@@ -18,6 +18,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.4.0",
+          "sha256": "a78a0bc1eaf9e6545c8aa56d66c88aa3bcdd21bac3fbb2028b0256a2f7992597",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.4.0/Still-Useful-a78a0bc1eaf9.ipa",
+          "size": 3574116,
+          "minOSVersion": "17.0",
+          "date": "2026-12-27T20:47:47Z",
+          "localizedDescription": "Keep the Mac window open to sync while you work. On iPhone, saves sync when you open Still Useful and when iOS allows background refresh. Pair once in Settings on both devices. Shared event links now show the venue and time when a single current listing matches. Keep both extensions when updating."
+        },
+        {
           "version": "0.3.0",
           "sha256": "6de7ce5ed21daefdfd78c98b914887e0f450a818d751b1982db871dca0ee28d3",
           "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.3.0/Still-Useful-6de7ce5ed21d.ipa",
