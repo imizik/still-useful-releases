@@ -1,0 +1,38 @@
+{
+  "name": "Still Useful",
+  "identifier": "app.stilluseful.source",
+  "subtitle": "Still Useful for iPhone",
+  "description": "Install Still Useful and get new versions in SideStore.",
+  "iconURL": "https://raw.githubusercontent.com/imizik/still-useful-releases/main/icon.png",
+  "tintColor": "#FF5228",
+  "apps": [
+    {
+      "name": "Still Useful",
+      "bundleIdentifier": "app.stilluseful.personal",
+      "developerName": "Still Useful",
+      "subtitle": "Save links, mark film scenes and find music and events.",
+      "localizedDescription": "Share a link from another app. Mark a scene while you watch and add a note later. Find music and events based on what you save. Keep both extensions for the Share Sheet and widgets. Your library stays on this iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/imizik/still-useful-releases/main/icon.png",
+      "tintColor": "#FF5228",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-27T00:51:15Z",
+          "localizedDescription": "Save links from the Share Sheet, mark scenes while watching a film and browse music and events. Includes Quick Capture and For You widgets. The library stays on this iPhone.",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.1/Still-Useful-267f9afcfe46.ipa",
+          "size": 2194269,
+          "sha256": "267f9afcfe46b6c6b05e2cb6e170abb1995652cbefc5ae1aab24b43ea6b4108d",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
