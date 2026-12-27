@@ -11,12 +11,21 @@
       "name": "Still Useful",
       "bundleIdentifier": "app.stilluseful.personal",
       "developerName": "Still Useful",
-      "subtitle": "Save links, mark film scenes and find music and events.",
-      "localizedDescription": "Share a link from another app. Mark a scene while you watch and add a note later. Find music and events based on what you save. Keep both extensions for the Share Sheet and widgets. Your library stays on this iPhone.",
+      "subtitle": "Your day, music, NYC plans and notes in one place.",
+      "localizedDescription": "See upcoming plans, unfinished notes and fresh picks together. Calendar and Reminders are optional and off by default. Save a link from the Share Sheet, mark a scene while watching, or choose a set to hear. Keep both extensions for widgets and sharing. Your library stays on this iPhone.",
       "iconURL": "https://raw.githubusercontent.com/imizik/still-useful-releases/main/icon.png",
       "tintColor": "#FF5228",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "0.2.0",
+          "sha256": "574c5e7410e94f291a3cabfd31b20a0f5fa9243ea824835f8a015f095e731110",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.2.0/Still-Useful-574c5e7410e9.ipa",
+          "size": 2846551,
+          "minOSVersion": "17.0",
+          "date": "2026-12-27T02:38:30Z",
+          "localizedDescription": "Today brings together upcoming plans, the last thing you saved and fresh music, film and NYC picks. Search your library and picks together. Pin a show, check alternate screenings, or mark a scene and write later. Adds Today, NYC listings and Listen widgets. Calendar, Reminders and a private project file are optional. Keep both extensions when updating."
+        },
         {
           "version": "0.1",
           "date": "2026-12-27T00:51:15Z",
@@ -31,7 +40,10 @@
         "entitlements": [
           "com.apple.security.application-groups"
         ],
-        "privacy": {}
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Show today’s events in Still Useful when you turn on Calendar. Your agenda stays on this iPhone.",
+          "NSRemindersFullAccessUsageDescription": "Show reminders due today when you turn on Reminders. Still Useful does not edit your lists."
+        }
       }
     }
   ],
