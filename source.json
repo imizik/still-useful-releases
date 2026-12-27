@@ -11,12 +11,21 @@
       "name": "Still Useful",
       "bundleIdentifier": "app.stilluseful.personal",
       "developerName": "Still Useful",
-      "subtitle": "Your day, music, NYC plans and notes in one place.",
-      "localizedDescription": "See upcoming plans, unfinished notes and fresh picks together. Calendar and Reminders are optional and off by default. Save a link from the Share Sheet, mark a scene while watching, or choose a set to hear. Keep both extensions for widgets and sharing. Your library stays on this iPhone.",
+      "subtitle": "Decisions, saved ideas and things to do nearby.",
+      "localizedDescription": "Return to a scene, see which projects need a decision or find a show connected to something you kept. Pair the Mac and iPhone apps once using a private folder. Library sync and private reports are optional. Keep both extensions for sharing and widgets.",
       "iconURL": "https://raw.githubusercontent.com/imizik/still-useful-releases/main/icon.png",
       "tintColor": "#FF5228",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "0.3.0",
+          "sha256": "6de7ce5ed21daefdfd78c98b914887e0f450a818d751b1982db871dca0ee28d3",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.3.0/Still-Useful-6de7ce5ed21d.ipa",
+          "size": 3561792,
+          "minOSVersion": "17.0",
+          "date": "2026-12-27T06:15:18Z",
+          "localizedDescription": "Today brings a saved idea, a project question or plan, and a fresh pick together. Swipe for another pick. Mark a scene with one tap and add notes later. New Today widgets, a simpler Library, private project reports and optional encrypted folder sync for Mac and iPhone. Update in place using the same account. Keep both extensions and open the app once before using Share or widgets."
+        },
         {
           "version": "0.2.0",
           "sha256": "574c5e7410e94f291a3cabfd31b20a0f5fa9243ea824835f8a015f095e731110",
