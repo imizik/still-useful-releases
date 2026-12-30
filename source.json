@@ -18,6 +18,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.5.0",
+          "sha256": "c079f922399789ca8922778d730f82069d21ba3d61d4b15b6553ba0f1eb139f3",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.5.0/Still-Useful-c079f9223997.ipa",
+          "size": 4718762,
+          "minOSVersion": "17.0",
+          "date": "2026-12-30T16:40:09Z",
+          "localizedDescription": "Open Library → Money to check a receipt, follow up on a partial refund, or track a return, renewal, reimbursement or claim deadline. You can enter details manually if a scan fails. Money entries stay on this iPhone. Find older records in Settings → Earlier returns. Daily edition and the Today widget are optional. Update in place with the same account and both extensions. Keep the existing app installed."
+        },
+        {
           "version": "0.4.0",
           "sha256": "a78a0bc1eaf9e6545c8aa56d66c88aa3bcdd21bac3fbb2028b0256a2f7992597",
           "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.4.0/Still-Useful-a78a0bc1eaf9.ipa",
