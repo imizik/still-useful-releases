@@ -18,6 +18,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.5.2",
+          "sha256": "e96ae4e984c680d3f9ec355569ecc56a78af4469decbae567093206b45c88298",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.5.2/Still-Useful-e96ae4e984c6.ipa",
+          "size": 4861915,
+          "minOSVersion": "17.0",
+          "date": "2026-12-30T22:39:06Z",
+          "localizedDescription": "Today can alert you once a day about a checked deadline, decision, track or show. Connect your Daily file in Settings → Daily edition, turn on Today alerts and try Send test alert. Optional Check Today Alerts in Shortcuts gives your phone another chance to check. Background timing depends on iOS. Keep, Did it and Nah can guide future picks when you connect choices. Update in place with the same account and both extensions."
+        },
+        {
           "version": "0.5.0",
           "sha256": "c079f922399789ca8922778d730f82069d21ba3d61d4b15b6553ba0f1eb139f3",
           "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.5.0/Still-Useful-c079f9223997.ipa",
