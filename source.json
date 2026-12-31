@@ -18,6 +18,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.5.3",
+          "sha256": "9be2e46c260509dbe44bbc76be6ae55114fa597d5565b239bdace27df16648e3",
+          "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.5.3/Still-Useful-9be2e46c2605.ipa",
+          "size": 4932109,
+          "minOSVersion": "17.0",
+          "date": "2026-12-31T05:02:08Z",
+          "localizedDescription": "Today alerts can name the decision and let you answer Did it or Nah. Connect iPhone saves, feedback and Money in Settings. Daily can refresh while locked after the first unlock. Keep both extensions and check an old save after updating."
+        },
+        {
           "version": "0.5.2",
           "sha256": "e96ae4e984c680d3f9ec355569ecc56a78af4469decbae567093206b45c88298",
           "downloadURL": "https://github.com/imizik/still-useful-releases/releases/download/v0.5.2/Still-Useful-e96ae4e984c6.ipa",
